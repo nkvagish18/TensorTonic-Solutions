@@ -8,4 +8,4 @@ def expected_value_discrete(x: list, p: list) -> float:
     x=np.array(x)
     p=np.array(p)
     res = np.dot(x,p)
-    return res
+    return np.round(res,1)
